@@ -1,0 +1,64 @@
+[
+  {
+    "query": "what is unity xr?",
+    "answer": {
+      "context": "Understanding Unity XR",
+      "target": "Unity developers interested in AR/VR development",
+      "difficulty": "Beginner",
+      "subtasks": [
+        {
+          "title": "What is Unity XR?",
+          "details": "Understanding the scope of Unity's XR capabilities and its role in AR/VR development.",
+          "steps": [
+            "Unity XR encompasses the tools and features within the Unity game engine that facilitate the creation of augmented reality (AR) and virtual reality (VR) experiences.",
+            "It provides a comprehensive framework for developing cross-platform XR applications, supporting various headsets and AR devices.",
+            "Key components include input management, spatial tracking, rendering optimizations, and platform-specific APIs."
+          ]
+        },
+        {
+          "title": "Core Components of Unity XR",
+          "details": "Exploring essential components like XR Interaction Toolkit and XR SDKs.",
+          "steps": [
+            "The XR Interaction Toolkit (XRIT) simplifies the creation of intuitive interactions within XR applications by providing pre-built components for common interactions such as grabbing, manipulating, and selecting objects.",
+            "Various XR SDKs (Software Development Kits) integrate support for specific XR hardware platforms, enabling developers to target particular headsets or AR devices.",
+            "Understanding these components is crucial for building effective and immersive XR experiences."
+          ]
+        }
+      ],
+      "snippet": null,
+      "best_practices": [
+        "Always test your XR application on the target hardware to ensure compatibility and optimal performance.",
+        "Prioritize user experience by designing intuitive and comfortable interactions.",
+        "Optimize your application for performance to minimize latency and improve overall user experience."
+      ],
+      "gotchas": [
+        "Different XR devices have varying capabilities and limitations. Thoroughly research your target platform.",
+        "Managing input and tracking data can be complex. Utilize Unity's built-in tools and best practices.",
+        "Optimizing performance for XR applications requires careful consideration of rendering techniques and resource management."
+      ],
+      "docs": [
+        {
+          "title": "XR Interaction Toolkit - Unity - Manual",
+          "url": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@latest/"
+        },
+        {
+          "title": "XR Development in Unity: AR, VR and Spatial Solutions",
+          "url": "https://unity.com/solutions/xr"
+        },
+        {
+          "title": "XR - Unity - Manual",
+          "url": "https://docs.unity3d.com/6000.2/Documentation/Manual/XR.html"
+        },
+        {
+          "title": "Set up Unity for XR development | Meta Horizon OS Developers",
+          "url": "https://developers.meta.com/horizon/documentation/unity/unity-project-setup/"
+        },
+        {
+          "title": "Introduction to XR: VR, AR, and MR Foundations - Unity Learn",
+          "url": "https://learn.unity.com/course/introduction-to-xr-vr-ar-and-mr-foundations"
+        }
+      ]
+    },
+    "timestamp": 1757078031
+  }
+]
